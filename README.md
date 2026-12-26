@@ -1,6 +1,6 @@
 # Lexicon Studio
 
-&#x20;It's English Vocabulary Practise web site which was made by completely AI. I'm improving my English Level for Engineering. I'm prep school student and my English level was B1-. Now I passed B1+. I hope that I will make for B2
+&#x20;It's English Vocabulary Practice web site which was made by completely AI. I'm improving my English Level for Engineering. I'm prep school student and in the first time my English level was B1-. Now, I passed B1+. I hope that I will make for B2
 
 ## Features
 
